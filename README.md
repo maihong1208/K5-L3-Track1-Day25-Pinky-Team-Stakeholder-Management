@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | **Pinky** |
+| Dự án và việc AI hỗ trợ | **StudyBuddy AI** — Agent hỗ trợ sinh viên ôn tập, giải thích khái niệm có trích dẫn học liệu gốc và phản hồi bài tự luyện theo rubric môn học. |
+| Người dùng trực tiếp và người có quyền quyết định | **Người dùng trực tiếp:** Sinh viên thử nghiệm (50 sinh viên lớp K2022) và Giảng viên hướng dẫn (3 giảng viên). **Người có quyền quyết định:** Giảng viên hướng dẫn (duyệt rubric & cho phép thử tại lớp), Trưởng khoa CNTT (duyệt sandbox & quyết định dùng chính thức). |
+| Giai đoạn hiện tại | **Phát triển MVP & chuẩn bị mở Pilot có kiểm soát** (đã test nội bộ trên 20 bài mẫu đạt 85% khớp tiêu chí nháp; chuẩn bị chạy pilot 4 tuần với 50 sinh viên). |
+| Vấn đề cần xử lý tiếp | Chốt 5 tiêu chí phản hồi/chấm bắt buộc (rubric) và bộ 20 bài kiểm thử chuẩn với Giảng viên hướng dẫn để đạt ngưỡng ≥90% trước khi mở cho lớp học. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
@@ -64,10 +64,10 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 
 ## Trước khi gửi
 
-- [ ] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
-- [ ] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
-- [ ] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
-- [ ] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
-- [ ] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
-- [ ] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
+- [x] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
+- [x] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
+- [x] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
+- [x] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
+- [x] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
+- [x] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
 - [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.
