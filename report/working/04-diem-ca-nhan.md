@@ -1,7 +1,10 @@
-# Nháp · Điểm Team Health cá nhân
+# Phiếu điểm Team Health cá nhân
 
-Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó nhóm tính trung bình, ghi khoảng thấp–cao và bàn chỗ lệch nhiều nhất trong [bài 4](../team/04-team-health-growth.md). Thêm một dòng cho mỗi thành viên. Đây là phiếu hỗ trợ, không phải sản phẩm nộp riêng theo slide.
+| Khía cạnh | Điểm (1-5) | Ghi chú |
+| --- | --- | --- |
+| **Chất lượng AI** | 4 | Pilot accuracy 85%, chưa đo trên báo cáo thật. Cần mở rộng test suite. |
+| **Tiến độ** | 3 | Auth chưa sẵn sàng, chờ rubric final. Có thể chậm 1 tuần. |
+| **Tinh thần team** | 4 | Cả nhóm sẵn sàng nêu vấn đề, nhưng 2 người lo ảnh hưởng tiến độ. |
+| **Tốc độ ra sản phẩm** | 3 | CI/CD chưa auto, deploy thủ công chậm. Cần setup infra. |
 
-| Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
-| --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+**Điểm trung bình:** 3.5
